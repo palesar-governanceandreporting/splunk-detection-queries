@@ -15,7 +15,6 @@ index=windowslogs EventID=4625
 | stats count by AccountName, SourceIp
 ```
 
-
 ### Use Case
 Identify accounts being targeted by repeated failed login attempts.
 
@@ -31,8 +30,6 @@ Monitor process creation events to detect suspicious or malicious activity.
 index=windowslogs EventID=1
 | table _time ParentProcessId ProcessId CommandLine
 ```
-
-
 ### Use Case
 Analyse process behaviour and identify unusual command-line execution.
 
